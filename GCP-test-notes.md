@@ -35,3 +35,16 @@ fasterq-dump SRR7811753 -O test -t test
 
 ```
 
+
+--------------------------------------------------
+
+```bash
+# started gcp instance with 500Gb disk for tmp files. Need to format and mount disk.
+# instructions: https://www.cloudbooklet.com/attach-and-mount-disks-to-vm-instance-in-google-cloud/
+sudo mkfs.ext4 -m 0 -F -E lazy_itable_init=0,lazy_journal_init=0,discard /dev/DEVICE_ID
+sudo mkdir -p /scratch/
+sudo mount -o discard,defaults /dev/sdb /scratch
+sudo chmod a+w /scratch/
+```
+
+
