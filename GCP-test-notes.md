@@ -47,4 +47,6 @@ sudo mount -o discard,defaults /dev/sdb /scratch
 sudo chmod a+w /scratch/
 ```
 
+### Actually setting up a SSD may be much faster than HD  
+https://github.com/ncbi/sra-tools/issues/268#issuecomment-575071886
 
